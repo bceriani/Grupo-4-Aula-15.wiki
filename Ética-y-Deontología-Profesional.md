@@ -1,5 +1,3 @@
-# Welcome to the Grupo-4-Aula-15 wiki!
-
 ## Ética y Deontología Profesional:
 ### Subir en la Wiki la respuesta a la situación problemática del grupo en conjunto (NO DEBE SUPERAR LOS 10 -DIEZ- RENGLONES ).
 
