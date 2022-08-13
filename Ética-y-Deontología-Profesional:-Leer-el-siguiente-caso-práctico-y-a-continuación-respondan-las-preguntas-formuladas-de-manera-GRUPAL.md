@@ -15,13 +15,9 @@ Artículo 157 bis: Será reprimido con la pena de prisión de un (1) mes a dos (
 -  Ilegítimamente insertare o hiciere insertar datos en un archivo de datos personales.
 Cuando el autor sea funcionario público sufrirá, además, pena de inhabilitación especial de un (1) a cuatro (4) años.
 
-3.	Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
-Hacé la denuncia ante la dependencia policial más cercana a su domicilio (comisaría de tu barrio en cualquier lugar del país) o al fiscal en cibercrimen de la Procuración General de la Nación, Dr. Horacio Azzolin, cibercrimen@mpf.gov.ar, teléfono de contacto, 6089-9000, interno N° 9266.
-División Delitos Tecnológicos de la Policía Federal Argentina.
-Cavia 3350 1° Ciudad Autónoma de Buenos Aires.
-Tel. 4800-1120/4370-5899.
-Correo electrónico: delitostecnologicos@policiafederal.gov.ar
-Tienen obligación de tomar tu denuncia.
+3.	Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿Dónde podrías denunciarlos y por qué?
+Se realiza la denuncia ante la dependencia policial más cercana a su domicilio (comisaría de tu barrio en cualquier lugar del país) o al fiscal en cibercrimen de la Procuración General de la Nación, o División Delitos Tecnológicos de la Policía Federal Argentina, los mismos Tienen obligación de tomar tu denuncia.
+
  Fundamente quién o quiénes serían a tu criterio el/los responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
 Si bien tanto el dueño de la veterinaria como el Programador son responsables considero que el Programador es el mayor responsable en el caso que este sea un profesional y no un amateur, ya que debe ser consciente e instruido sobre la seguridad informática y sus riesgos, garantizando así su profesionalidad, confidencialidad e integridad ya que conoce  el peligro, y/o riesgo que esto conlleva evitando así filtración de información y evitar daños.
 En tanto que los dueños de las mascotas y el servidor no poseen ninguna responsabilidad en este asunto.
