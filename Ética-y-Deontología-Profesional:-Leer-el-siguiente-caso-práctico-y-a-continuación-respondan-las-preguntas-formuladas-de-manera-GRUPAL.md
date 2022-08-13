@@ -10,9 +10,9 @@ Las disposiciones de la presente ley también serán aplicables, en cuanto resul
 •	También se vulnero la ley de Delitos Informáticos Nº  26.388 que sanciona el  “acceder de manera ilegítima a bancos de datos personales, revelando información o insertando datos en un archivo de datos personales. Si el autor es funcionario público, sufre además pena de inhabilitación”.
 ARTÍCULO 8º — Sustitúyese el artículo 157 bis del Código Penal, por el siguiente:
 Artículo 157 bis: Será reprimido con la pena de prisión de un (1) mes a dos (2) años el que:
-1. A sabiendas e ilegítimamente, o violando sistemas de confidencialidad y seguridad de datos, acceder, de cualquier forma, a un banco de datos personales;
-2. Ilegítimamente proporcionare o revelare a otro información registrada en un archivo o en un banco de datos personales cuyo secreto estuviere obligado a preservar por disposición de la ley.
-3. Ilegítimamente insertare o hiciere insertar datos en un archivo de datos personales.
+- A sabiendas e ilegítimamente, o violando sistemas de confidencialidad y seguridad de datos, acceder, de cualquier forma, a un banco de datos personales;
+- Ilegítimamente proporcionare o revelare a otro información registrada en un archivo o en un banco de datos personales cuyo secreto estuviere obligado a preservar por disposición de la ley.
+-  Ilegítimamente insertare o hiciere insertar datos en un archivo de datos personales.
 Cuando el autor sea funcionario público sufrirá, además, pena de inhabilitación especial de un (1) a cuatro (4) años.
 
 3.	Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
